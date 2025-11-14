@@ -1,0 +1,7 @@
+numpy
+pandas
+openpyxl
+scikit-learn
+tensorflow>=2.0
+python-docx
+pyserial

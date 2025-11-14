@@ -1,0 +1,26 @@
+{
+  "features": [
+    "acc_x",
+    "acc_y",
+    "acc_z",
+    "gyro_x",
+    "gyro_y",
+    "gyro_z",
+    "mag_x",
+    "mag_y",
+    "mag_z"
+  ],
+  "label_col": "event_class",
+  "target_hz": 20,
+  "window_sec": 5,
+  "step_sec": 2.5,
+  "epochs": 200,
+  "batch": 64,
+  "test_size": 0.2,
+  "val_split": 0.1,
+  "scaler_path": "d:\\Yash Coding\\sih final\\Ai model train\\LSTM\\driving-ai\\models\\artifacts\\raw14_standard_scaler.pkl",
+  "checkpoint": "d:\\Yash Coding\\sih final\\Ai model train\\LSTM\\driving-ai\\models\\checkpoints\\best_raw14_lstm.keras",
+  "merged_source": "d:\\Yash Coding\\sih final\\Ai model train\\LSTM\\driving-ai\\models\\merged\\raw14_merged.csv",
+  "seed": 42,
+  "log_dir": "d:\\Yash Coding\\sih final\\Ai model train\\LSTM\\driving-ai\\models\\logs\\run-20251115-011410"
+}
