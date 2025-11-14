@@ -1,0 +1,2 @@
+$py = "d:\Yash Coding\sih final\Ai model train\LSTM\driving-ai\venv\Scripts\python.exe"
+& $py "d:\Yash Coding\sih final\Ai model train\LSTM\driving-ai\code\realtime_ai.py" --demo --hz 20

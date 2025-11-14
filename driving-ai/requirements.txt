@@ -5,3 +5,4 @@ scikit-learn
 tensorflow>=2.0
 python-docx
 pyserial
+matplotlib

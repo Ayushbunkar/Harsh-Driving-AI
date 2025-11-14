@@ -67,3 +67,18 @@ $py = "d:\Yash Coding\sih final\Ai model train\LSTM\driving-ai\venv\Scripts\pyth
 & $py "d:\Yash Coding\sih final\Ai model train\LSTM\driving-ai\code\convert_tflite.py"
 ```
 Output: `driving-ai/models/rash_lstm.tflite` (mobile-ready via Select TF Ops)
+
+## One-Command Live Test
+- With hardware (20 Hz recommended; use 7 or 9 values per line):
+```powershell
+$py = "d:\Yash Coding\sih final\Ai model train\LSTM\driving-ai\venv\Scripts\python.exe"
+& $py "d:\Yash Coding\sih final\Ai model train\LSTM\driving-ai\code\realtime_ai.py" --port COM5 --baud 115200 --hz 20
+```
+- Without hardware (demo mode):
+```powershell
+$py = "d:\Yash Coding\sih final\Ai model train\LSTM\driving-ai\venv\Scripts\python.exe"
+& $py "d:\Yash Coding\sih final\Ai model train\LSTM\driving-ai\code\realtime_ai.py" --demo --hz 20
+```
+Notes:
+- If your ESP32 sends only 7 values (AX,AY,AZ,GX,GY,GZ,SPEED), we fill mag_x/y/z with 0 for prediction.
+- For best results match training rate (20 Hz). At lower Hz, you’ll need longer time to fill a 5s window.
